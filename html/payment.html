@@ -97,17 +97,44 @@
             </fieldset>
             <fieldset class="form-date__group">
               <legend class="form-date__legend">Delivery data</legend>
+              <div class="form-date__body">
+                <label for="shopping-method" class="form-date__name">
+                  Choose s shipping method
+                </label>
+                <select required class="form-date__select" name="shoppingMethod" id="shopping-method">
+                  <option class="form-date__option" value="" selected disabled>Choose a shopping method</option>
+                  <option class="form-date__option" value="nova-pohta" selected>Nova Poshta</option>
+                  <option class="form-date__option" value="ukrposhta">Ukrposhta</option>
+                  <option class="form-date__option" value="mestposhta">Mestposhta</option>
+                </select>
+              </div>
+              <div class="form-date__body">
+                <label for="post-office" class="form-date__name">
+                  Post office
+                </label>
+                <select required class="form-date__select" name="postOffice" id="post-office">
+                  <option class="form-date__option" value="" selected disabled>Choose branch</option>
+                </select>
+              </div>
             </fieldset>
             <fieldset class="form-date__group">
               <legend class="form-date__legend">Payment method</legend>
+              <div class="form-date__radio">
+                <input class="form-date__radio--active" type="radio" name="paymentMethod" id="payment-cash" value="cash">
+                <label for="payment-cash">Cash</label>
+              </div>
+              <div class="form-date__radio">
+                <input class="form-date__radio--active" type="radio" name="paymentMethod" id="payment-card" value="card" checked>
+                <label for="payment-card">Payment by card</label>
+              </div>
             </fieldset>
-            
           </div>
           <div class=" payment-form__item payment-form__product form-product">
-
+          
           </div>
-          <div class=" payment-form__item payment-form__btns form-btns">
-
+          <div class="basket-btns payment-form__item payment-form__btns form-btns">
+            <button  class="basket-btns__btn basket-btn payment-form__back" type="button">Back</button>
+            <button class="basket-btns__btn basket-btn basket-btn--active payment-form__submit" type="submit">Payment</button>
           </div>
         </form>
       </div>
