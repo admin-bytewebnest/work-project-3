@@ -1,6 +1,6 @@
 .payment-form {
     display: grid;
-    grid-template-rows: 1fr 50px;
+    grid-template-rows: 1fr 50px; //Изменил
     grid-template-areas: 
     "date product"
     "btns .";
@@ -77,7 +77,7 @@
         flex-direction: column;
         gap: 8px;
         max-width: 569px;
-        height: 57px;
+        height: auto; //Изменил
         margin-bottom: 30px;
     }
     &__select {
@@ -96,7 +96,7 @@
         background-color: transparent;
     }
     &__radio--active[type='radio'] {
-        accent-color: rgb(248, 50, 91);
+        // accent-color: rgb(248, 50, 91);
     }
 
 

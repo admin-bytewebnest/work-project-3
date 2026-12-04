@@ -213,6 +213,18 @@
     cart[index].quantity = Number.isFinite(quantity) && quantity >= 1 ? quantity : 1
 
     saveCart(cart)
+
+    //Не даем перейти к оплате, если страница пуста
+    const checkoutButton = document.querySelector(".basket-btn--active")
+
+    if (checkoutButton) {
+      checkoutButton.addEventListener('click', event => {
+        if (getCart.length === 0) {
+          event.preventDefault()
+        }
+      })
+    }
+
     renderBasket()
   })
 

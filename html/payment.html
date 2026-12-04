@@ -101,12 +101,77 @@
                 <label for="shopping-method" class="form-date__name">
                   Choose s shipping method
                 </label>
-                <select required class="form-date__select" name="shoppingMethod" id="shopping-method">
+                <!-- <select required class="form-date__select" name="shoppingMethod" id="shopping-method">
                   <option class="form-date__option" value="" selected disabled>Choose a shopping method</option>
                   <option class="form-date__option" value="nova-pohta" selected>Nova Poshta</option>
                   <option class="form-date__option" value="ukrposhta">Ukrposhta</option>
                   <option class="form-date__option" value="mestposhta">Mestposhta</option>
-                </select>
+                </select> -->
+                <!-- SHOPPING METHOD -->
+  <div
+    class="custom-select"
+    data-name="shoppingMethod"
+    data-required="true"
+    data-placeholder="Choose a shopping method"
+  >
+
+    <button
+      class="custom-select__trigger"
+      type="button"
+      role="combobox"
+      aria-haspopup="listbox"
+      aria-expanded="false"
+    >
+      <span class="custom-select__value"></span>
+      <span class="custom-select__arrow"></span>
+    </button>
+
+    <div class="custom-select__wrapper">
+
+      <ul
+        class="custom-select__dropdown"
+        role="listbox"
+        hidden
+      >
+
+        <li
+          class="custom-select__option"
+          role="option"
+          aria-disabled="true"
+        >
+          Choose a shopping method
+        </li>
+
+        <li
+          class="custom-select__option"
+          role="option"
+          data-value="nova-pohta"
+          aria-selected="true"
+        >
+          Nova Poshta
+        </li>
+
+        <li
+          class="custom-select__option"
+          role="option"
+          data-value="ukrposhta"
+        >
+          Ukrposhta
+        </li>
+
+        <li
+          class="custom-select__option"
+          role="option"
+          data-value="mestposhta"
+        >
+          Mestposhta
+        </li>
+
+      </ul>
+
+    </div>
+
+  </div>
               </div>
               <div class="form-date__body">
                 <label for="post-office" class="form-date__name">
@@ -130,7 +195,7 @@
             </fieldset>
           </div>
           <div class=" payment-form__item payment-form__product form-product">
-          
+            
           </div>
           <div class="basket-btns payment-form__item payment-form__btns form-btns">
             <button  class="basket-btns__btn basket-btn payment-form__back" type="button">Back</button>
@@ -183,5 +248,7 @@
     </div>
   </footer>
   <script src="../js/burger.js"></script>
+  <script src="../js/custom-select.js"></script>
+  <script src="../js/payment.js"></script>
 </body>
 </html>

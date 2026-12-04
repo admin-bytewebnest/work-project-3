@@ -1,0 +1,73 @@
+.form-date {
+
+    &__radio {
+
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        &--active {
+
+            appearance: none;
+            -webkit-appearance: none;
+
+            position: relative;
+
+            width: 20px;
+            height: 20px;
+
+            flex-shrink: 0;
+
+            border: 1px solid rgb(248, 50, 91);
+            border-radius: 50%;
+
+            cursor: pointer;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            transition: 0.2s ease;
+
+            &::before {
+
+                content: "";
+
+                width: 10px;
+                height: 10px;
+
+                border-radius: 50%;
+
+                background-color: rgb(248, 50, 91);
+
+                transform: scale(0);
+
+                transition: transform 0.2s ease;
+
+            }
+
+            &:checked {
+
+                &::before {
+                    transform: scale(1);
+                }
+
+            }
+
+            &:focus-visible {
+                outline: 2px solid white;
+                outline-offset: 3px;
+            }
+
+        }
+
+        label {
+
+            color: white;
+            cursor: pointer;
+
+        }
+
+    }
+
+}
