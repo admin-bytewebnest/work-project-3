@@ -197,6 +197,7 @@
   })
 
   // Сохраняем новое количество после завершения ввода
+    // Сохраняем новое количество после завершения ввода
   basketContainer.addEventListener("change", event => {
     if (!event.target.matches(".details-calc__number")) return
 
@@ -213,19 +214,18 @@
     cart[index].quantity = Number.isFinite(quantity) && quantity >= 1 ? quantity : 1
 
     saveCart(cart)
-
-    //Не даем перейти к оплате, если страница пуста
-    const checkoutButton = document.querySelector(".basket-btn--active")
-
-    if (checkoutButton) {
-      checkoutButton.addEventListener('click', event => {
-        if (getCart.length === 0) {
-          event.preventDefault()
-        }
-      })
-    }
-
     renderBasket()
+  })
+
+  // Переход на страницу оплаты (с пустой корзиной не пускаем)
+  const checkoutButton = document.querySelector(".basket-btn--active")
+
+  checkoutButton?.addEventListener("click", event => {
+    event.preventDefault()
+
+    if (getCart().length === 0) return
+
+    window.location.href = "./payment.html"
   })
 
   // Обновляем отображение при изменении ширины экрана

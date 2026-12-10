@@ -18,7 +18,7 @@
     return `${value.toLocaleString("uk-UA")} ₴`
   }
 
-  // Создаём один item товара
+    // Создаём один item товара
   function createItem(product) {
     const item = document.createElement("div")
     item.className = "form-product__item"
@@ -37,15 +37,10 @@
 
     const quantity = document.createElement("p")
     quantity.className = "form-product__quantity"
-    quantity.textContent = `${product.quantity} × ${formatPrice(product.price)}`
+    quantity.textContent = `Quantity: ${product.quantity}`
 
     info.append(title, quantity)
-
-    const price = document.createElement("p")
-    price.className = "form-product__price"
-    price.textContent = formatPrice(product.price * product.quantity)
-
-    item.append(image, info, price)
+    item.append(image, info)
 
     return item
   }
